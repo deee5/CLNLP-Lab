@@ -1,7 +1,7 @@
 # Experiment 7: Sentiment Analysis on IMDB Movie Reviews (Logistic Regression, LSTM, Transformer & BERT)
 
-**Name:** Aantriksh Sood  
-**SAP ID:** 500124259  
+**Name:** Tanvi Singhal  
+**SAP ID:** 500126859  
 
 ## Objective
 To implement binary sentiment analysis on the IMDB 50K Movie Reviews dataset using four model families—**Logistic Regression**, **Bidirectional LSTM**, **Vanilla Transformer Encoder**, and pretrained **BERT**—and to perform a comparative analysis across all models using **Precision**, **Recall**, **F1-Score**, and **Confusion Matrices**.
