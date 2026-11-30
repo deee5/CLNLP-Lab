@@ -1,7 +1,7 @@
 # Experiment 6: GloVe Word Embeddings and N-gram Language Model
 
-**Name:** Aantriksh Sood  
-**SAP ID:** 500124259  
+**Name:** Tanvi singhal
+**SAP ID:** 500126859
 
 ## Objective
 To implement the GloVe (Global Vectors for Word Representation) algorithm to generate word embeddings from a text corpus and find the words most similar to **"King"**, using two approaches (from scratch, and a pretrained Gensim model). The experiment also builds a statistical N-gram language model from scratch that predicts the next word in a sequence from the preceding words.
