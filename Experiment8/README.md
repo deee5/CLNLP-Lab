@@ -1,7 +1,7 @@
 # Experiment 8: Multilingual Abstractive Text Summarization (mT5 vs mBART on XL-Sum Hindi)
 
-**Name:** Aantriksh Sood  
-**SAP ID:** 500124259  
+**Name:** Tanvi Singhal  
+**SAP ID:** 500126859  
 
 ## Objective
 To implement and evaluate abstractive text summarization using two multilingual Transformer sequence-to-sequence architectures—**mT5** (*Multilingual Text-to-Text Transfer Transformer*) and **mBART** (*Multilingual Bidirectional and Auto-Regressive Transformers*)—on the **Hindi (`hi`)** split of the **XL-Sum** dataset, comparing their performance via **ROUGE-1**, **ROUGE-2**, **ROUGE-L**, and **mBERT BERTScore**.
